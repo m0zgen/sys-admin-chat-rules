@@ -42,7 +42,7 @@ We publish information regarding:
 * **Format:** Standard 4/48 (4 hours at the top, 48 hours in the feed).
 * **Pricing & Donations:**
     * Content providing **clear benefits/discounts** for subscribers may be considered for a lower fee.
-    * Standard sponsored post: **Starting from $50 (Donation).**
+    * Standard sponsored post: **Starting from $50.**
 
 ---
 
